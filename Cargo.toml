@@ -1,0 +1,47 @@
+[package]
+name = "bitcoin2050-partial-archives"
+version = "1.0.0"
+description = "How Bitcoin nodes can share the old blocks: each keeps a part, and sees which parts too few others keep."
+authors = ["Mounir R'Quiba"]
+edition = "2024"
+rust-version = "1.89"
+license = "Apache-2.0"
+homepage = "https://bitcoin2050.org"
+repository = "https://github.com/bitcoin-2050/partial-archives"
+readme = "README.md"
+keywords = ["bitcoin", "archive", "blocks", "pruning", "blockchain"]
+categories = ["cryptography::cryptocurrencies", "algorithms"]
+include = ["/src/**", "/README.md", "/CHANGELOG.md", "/LICENSE", "/NOTICE"]
+
+[dependencies]
+
+[dev-dependencies]
+# SHA-256, to check the identifier of the feature against its text.
+bitcoin2050-primitives = "1.0.0"
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+unused_must_use = "deny"
+unused_qualifications = "warn"
+unreachable_pub = "warn"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+# Errors are never swallowed, and external data never panics the process.
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+let_underscore_must_use = "deny"
+indexing_slicing = "warn"
+todo = "deny"
+unimplemented = "deny"
+dbg_macro = "deny"
+min_ident_chars = "warn"
+# A new variant shows every match that must decide what to do with it.
+wildcard_enum_match_arm = "warn"
+too_many_lines = "warn"
+cognitive_complexity = "warn"
+nonminimal_bool = "warn"
+allow_attributes_without_reason = "warn"
+shadow_unrelated = "warn"
