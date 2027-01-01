@@ -1,5 +1,7 @@
 # bitcoin2050-partial-archives
 
+[![tests](https://github.com/bitcoin-2050/partial-archives/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/bitcoin-2050/partial-archives/actions/workflows/tests.yml) [![crates.io](https://img.shields.io/crates/v/bitcoin2050-partial-archives)](https://crates.io/crates/bitcoin2050-partial-archives) [![docs.rs](https://img.shields.io/docsrs/bitcoin2050-partial-archives)](https://docs.rs/bitcoin2050-partial-archives) [![license](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/bitcoin-2050/partial-archives/blob/main/LICENSE)
+
 ![With bitcoin2050-partial-archives, the 792 GB of old Bitcoin blocks are cut into 20 classes, and each node keeps one, of 38 to 43 GB.](https://bitcoin2050.org/pictures/partial-archives/cover.svg)
 
 The Bitcoin chain weighs close to 800 GB, so many people delete the old blocks. This crate is a rule to share them: each node keeps a part, and can see which parts too few others keep. The more nodes follow it, the fewer old blocks are missing.
